@@ -1,0 +1,1618 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1B3A6B">
+
+<!-- SEO -->
+<title>Plan de Acción 2026 · Emaús Hombres · San Antonio de Padua</title>
+<meta name="description" content="Plan de Acción 2026 de la Comunidad Emaús Hombres de la Parroquia San Antonio de Padua de Sabanalarga. 29 acciones delegadas a 5 comités y 3 comisiones transversales.">
+
+<!-- Open Graph para WhatsApp / Redes -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plan de Acción 2026 · Emaús Hombres">
+<meta property="og:description" content="29 acciones · 5 comités · 3 comisiones. Toca tu rol o comité para ver tus acciones del plan.">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Emaús Hombres · Sabanalarga">
+
+<!-- Icono -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%231B3A6B'/%3E%3Cpath d='M50 18 L50 75 M28 35 L72 35' stroke='%23C49A00' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E">
+
+<style>
+  /* ============ RESET & BASE ============ */
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #2a2a2a;
+    background: #f7f5f0;
+    line-height: 1.55;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  img, svg { display: block; max-width: 100%; }
+  button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+  /* ============ PALETA ============ */
+  :root {
+    --navy: #1B3A6B;
+    --navy-dark: #122847;
+    --gold: #B8860B;
+    --gold-soft: #C49A00;
+    --paper: #f7f5f0;
+    --paper-2: #fdfbf6;
+    --line: #e6e1d4;
+    --text: #2a2a2a;
+    --muted: #6c6760;
+
+    --c-coord: #1B3A6B;
+    --c-coord-bg: #e7edf5;
+    --c-form: #5B3A8F;
+    --c-form-bg: #efeaf6;
+    --c-lit:   #A87100;
+    --c-lit-bg:#fbf2db;
+    --c-pas:   #1B7A3E;
+    --c-pas-bg:#e3f3e8;
+    --c-int:   #6D4099;
+    --c-int-bg:#f0e8f7;
+    --c-frat:  #B33A2E;
+    --c-frat-bg:#fcebeb;
+    --c-pros:  #B8860B;
+    --c-pros-bg:#fbf2db;
+    --c-semb:  #185FA5;
+    --c-semb-bg:#e1eaf6;
+    --c-ret:   #6D4099;
+    --c-ret-bg:#f0e8f7;
+  }
+
+  /* ============ APP SHELL ============ */
+  .app {
+    max-width: 760px;
+    margin: 0 auto;
+    min-height: 100vh;
+    background: var(--paper);
+  }
+  .topbar {
+    position: sticky; top: 0; z-index: 50;
+    background: var(--navy);
+    color: white;
+    padding: 14px 20px;
+    display: flex; align-items: center; gap: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .topbar .back {
+    display: none;
+    background: rgba(255,255,255,0.12);
+    color: white;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.15s;
+  }
+  .topbar .back:hover { background: rgba(255,255,255,0.2); }
+  .topbar .back.visible { display: inline-flex; align-items: center; gap: 4px; }
+  .topbar .title {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .topbar .cross { font-size: 18px; opacity: 0.85; }
+
+  main { padding: 24px 20px 60px; }
+
+  /* ============ VIEWS ============ */
+  .view { display: none; animation: fadeIn 0.25s ease; }
+  .view.active { display: block; }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(6px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ============ HOME ============ */
+  .home-hero {
+    text-align: center;
+    padding: 8px 0 22px;
+  }
+  .home-hero .badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gold);
+    background: rgba(184, 134, 11, 0.1);
+    padding: 4px 12px;
+    border-radius: 99px;
+    margin-bottom: 14px;
+    letter-spacing: 0.4px;
+  }
+  .home-hero h1 {
+    font-size: 26px;
+    color: var(--navy);
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 8px;
+  }
+  .home-hero p {
+    font-size: 15px;
+    color: var(--muted);
+    max-width: 480px;
+    margin: 0 auto;
+  }
+  .home-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin: 20px 0 28px;
+    padding: 14px 10px;
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+  .home-stats .s { text-align: center; }
+  .home-stats .s .n { font-size: 20px; font-weight: 700; color: var(--navy); display: block; line-height: 1.1; }
+  .home-stats .s .l { font-size: 11px; color: var(--muted); }
+
+  .section-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin: 24px 0 10px;
+    padding-left: 2px;
+  }
+  .section-title:first-of-type { margin-top: 8px; }
+
+  .menu-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .menu-card {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--card-color, var(--navy));
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-align: left;
+    width: 100%;
+    transition: transform 0.12s, box-shadow 0.15s, border-color 0.15s;
+  }
+  .menu-card:hover, .menu-card:active {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(27, 58, 107, 0.08);
+  }
+  .menu-card .icon {
+    font-size: 26px;
+    width: 44px; height: 44px;
+    display: flex; align-items: center; justify-content: center;
+    border-radius: 8px;
+    background: var(--card-bg, #e7edf5);
+    flex-shrink: 0;
+  }
+  .menu-card .meta { flex: 1; min-width: 0; }
+  .menu-card .meta .name {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 2px;
+  }
+  .menu-card .meta .sub {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .menu-card .arrow {
+    font-size: 20px;
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  .menu-card .counts {
+    display: inline-flex;
+    gap: 8px;
+    margin-top: 6px;
+  }
+  .menu-card .counts span {
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 99px;
+    background: white;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .menu-card .counts .lid { color: var(--card-color, var(--navy)); border-color: var(--card-color, var(--navy)); }
+
+  .menu-grid.secondary .menu-card {
+    border-left-width: 3px;
+    padding: 12px 14px;
+  }
+  .menu-grid.secondary .menu-card .icon {
+    width: 38px; height: 38px; font-size: 20px;
+  }
+
+  /* ============ COMITÉ / ROL DETAIL ============ */
+  .detail-header {
+    background: var(--card-color, var(--navy));
+    color: white;
+    padding: 22px 20px 24px;
+    border-radius: 12px;
+    margin: -8px -4px 18px;
+    position: relative;
+    overflow: hidden;
+  }
+  .detail-header::before {
+    content: "";
+    position: absolute;
+    top: -40px; right: -40px;
+    width: 140px; height: 140px;
+    background: rgba(255,255,255,0.07);
+    border-radius: 50%;
+  }
+  .detail-header .icon-big {
+    font-size: 38px;
+    margin-bottom: 8px;
+    position: relative;
+    z-index: 1;
+  }
+  .detail-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 4px;
+    position: relative;
+    z-index: 1;
+  }
+  .detail-header .resp {
+    font-size: 14px;
+    opacity: 0.92;
+    position: relative;
+    z-index: 1;
+  }
+  .detail-header .resp-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    opacity: 0.7;
+    margin-bottom: 2px;
+  }
+  .funcion-card {
+    background: var(--card-bg);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    border: 1px solid rgba(0,0,0,0.04);
+  }
+  .funcion-card .label {
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--card-color);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 6px;
+  }
+  .funcion-card p {
+    font-size: 14px;
+    color: #404040;
+    line-height: 1.55;
+  }
+
+  /* ============ DOWNLOAD PDF BUTTON ============ */
+  .pdf-btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--card-color, var(--navy));
+    color: white;
+    padding: 11px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.15s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+  }
+  .pdf-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+    filter: brightness(1.1);
+  }
+  .pdf-btn:active { transform: translateY(0); }
+  .pdf-btn .ico {
+    width: 18px; height: 18px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 4px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px;
+  }
+  .pdf-btn-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 18px;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .pdf-btn.secondary {
+    background: var(--paper-2);
+    color: var(--card-color, var(--navy));
+    border: 1px solid var(--card-color, var(--navy));
+    box-shadow: none;
+  }
+  .pdf-btn-hint {
+    font-size: 11px;
+    color: var(--muted);
+    text-align: right;
+    margin-top: -10px;
+    margin-bottom: 14px;
+    font-style: italic;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 14px;
+    background: var(--paper-2);
+    padding: 4px;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+  }
+  .tab {
+    flex: 1;
+    padding: 9px 12px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    text-align: center;
+    transition: all 0.15s;
+  }
+  .tab.active {
+    background: var(--card-color, var(--navy));
+    color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  }
+  .tab .count {
+    display: inline-block;
+    margin-left: 4px;
+    font-size: 11px;
+    padding: 1px 7px;
+    border-radius: 99px;
+    background: rgba(0,0,0,0.06);
+  }
+  .tab.active .count { background: rgba(255,255,255,0.22); }
+
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  .empty-msg {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--muted);
+    font-size: 14px;
+    font-style: italic;
+    background: var(--paper-2);
+    border-radius: 10px;
+    border: 1px dashed var(--line);
+  }
+
+  /* ============ ACCIÓN CARD ============ */
+  .accion {
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-bottom: 8px;
+    overflow: hidden;
+    transition: border-color 0.15s, box-shadow 0.15s;
+  }
+  .accion.open {
+    border-color: var(--card-color, var(--navy));
+    box-shadow: 0 3px 12px rgba(27, 58, 107, 0.08);
+  }
+  .accion-header {
+    display: flex; align-items: flex-start; gap: 12px;
+    padding: 13px 14px;
+    width: 100%;
+    text-align: left;
+    transition: background 0.12s;
+  }
+  .accion-header:hover { background: rgba(0,0,0,0.02); }
+  .accion .cod-pill {
+    flex-shrink: 0;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--card-color, var(--navy));
+    background: var(--card-bg, #e7edf5);
+    padding: 4px 8px;
+    border-radius: 6px;
+    letter-spacing: 0.3px;
+  }
+  .accion .cod-pill.nuevo::after {
+    content: " 🆕";
+    font-size: 11px;
+  }
+  .accion .summary {
+    flex: 1; min-width: 0;
+  }
+  .accion .summary .text {
+    font-size: 14px;
+    color: var(--text);
+    font-weight: 500;
+    line-height: 1.45;
+  }
+  .accion .summary .meta-line {
+    margin-top: 4px;
+    font-size: 12px;
+    color: var(--muted);
+    display: flex; flex-wrap: wrap; gap: 8px;
+  }
+  .accion .summary .meta-line .pill {
+    background: white;
+    border: 1px solid var(--line);
+    padding: 2px 8px;
+    border-radius: 99px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+  .accion .chevron {
+    flex-shrink: 0;
+    font-size: 18px;
+    color: var(--muted);
+    transition: transform 0.2s;
+    margin-top: 2px;
+  }
+  .accion.open .chevron { transform: rotate(180deg); }
+
+  .accion-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .accion.open .accion-body { max-height: 600px; }
+  .accion-body-inner {
+    padding: 0 14px 14px;
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+    margin-top: 4px;
+  }
+  .accion-body-inner .row {
+    display: flex; gap: 10px;
+    padding: 8px 0;
+    font-size: 13px;
+    border-bottom: 1px dashed var(--line);
+  }
+  .accion-body-inner .row:last-child { border-bottom: none; }
+  .accion-body-inner .row .lab {
+    flex-shrink: 0;
+    width: 100px;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .accion-body-inner .row .val {
+    flex: 1;
+    color: var(--text);
+  }
+  .accion-body-inner .row .val.lidera-val {
+    font-weight: 600;
+    color: var(--card-color, var(--navy));
+  }
+
+  /* ============ CIERRE TASK ============ */
+  .cierre-card {
+    background: linear-gradient(135deg, var(--card-bg) 0%, white 100%);
+    border: 1px solid var(--card-color);
+    border-radius: 12px;
+    padding: 18px;
+    margin-top: 22px;
+  }
+  .cierre-card .label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--card-color);
+    margin-bottom: 8px;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .cierre-card p {
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 10px;
+  }
+  .cierre-card ol {
+    padding-left: 22px;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .cierre-card ol li { margin-bottom: 5px; line-height: 1.5; }
+  .cierre-card .deadline {
+    margin-top: 12px;
+    padding: 10px 12px;
+    background: white;
+    border-radius: 8px;
+    font-size: 13px;
+    color: var(--text);
+    border-left: 3px solid var(--card-color);
+  }
+  .cierre-card .deadline strong { color: var(--card-color); }
+
+  /* ============ COMISIONES ============ */
+  .comision-card {
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--c-color);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 12px;
+  }
+  .comision-card .head {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 12px;
+  }
+  .comision-card .icon-c {
+    width: 42px; height: 42px;
+    border-radius: 8px;
+    background: var(--c-bg);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+  .comision-card h3 {
+    font-size: 17px;
+    color: var(--c-color);
+    font-weight: 700;
+  }
+  .comision-card .proposito {
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 14px;
+    line-height: 1.55;
+  }
+  .comision-card .func-title {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--c-color);
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .comision-card ul {
+    padding-left: 18px;
+    font-size: 13.5px;
+    color: var(--text);
+  }
+  .comision-card ul li {
+    margin-bottom: 4px;
+    line-height: 1.5;
+  }
+
+  /* ============ MATRIZ ============ */
+  .matriz-filtros {
+    display: flex; flex-wrap: wrap; gap: 6px;
+    margin-bottom: 16px;
+  }
+  .filtro-chip {
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 99px;
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    color: var(--muted);
+    font-weight: 500;
+    transition: all 0.15s;
+  }
+  .filtro-chip.active {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+  }
+  .matriz-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .matriz-row {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 12px;
+    align-items: start;
+    padding: 12px 14px;
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+  .matriz-row .cod {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--navy);
+    background: white;
+    padding: 4px 6px;
+    border-radius: 5px;
+    text-align: center;
+    border: 1px solid var(--line);
+  }
+  .matriz-row .body { font-size: 13px; color: var(--text); }
+  .matriz-row .body .desc { line-height: 1.45; margin-bottom: 5px; }
+  .matriz-row .body .tags {
+    display: flex; flex-wrap: wrap; gap: 5px;
+    font-size: 11px;
+  }
+  .matriz-row .body .tags .tag {
+    background: white;
+    padding: 2px 7px;
+    border-radius: 4px;
+    border: 1px solid var(--line);
+    color: var(--muted);
+  }
+  .matriz-row .body .tags .tag.lider {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+    font-weight: 600;
+  }
+  .matriz-row .body .tags .tag.peri {
+    background: #fef9e7;
+    border-color: #f0e3a8;
+    color: #8a6c00;
+  }
+  .matriz-row .body .tags .tag.nuevo {
+    background: #d4f1dc;
+    border-color: #8fcfa4;
+    color: #1B7A3E;
+    font-weight: 600;
+  }
+
+  /* ============ CONTEXTO ============ */
+  .ctx-card {
+    background: var(--paper-2);
+    border-left: 3px solid var(--gold);
+    padding: 14px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+  .ctx-card h3 {
+    font-size: 16px;
+    color: var(--navy);
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  .ctx-card p { font-size: 14px; color: var(--text); margin-bottom: 8px; }
+  .ctx-card p:last-child { margin-bottom: 0; }
+  .ctx-quote {
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+    font-size: 14.5px;
+    padding: 18px 14px;
+    margin: 20px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .ctx-quote .ref {
+    display: block;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--gold);
+    font-weight: 600;
+    margin-top: 6px;
+    letter-spacing: 0.3px;
+  }
+  .ctx-pasos {
+    display: flex; flex-direction: column; gap: 10px;
+    margin-top: 14px;
+  }
+  .ctx-paso {
+    display: flex; gap: 12px; align-items: flex-start;
+    background: var(--paper-2);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px 14px;
+  }
+  .ctx-paso .fecha {
+    flex-shrink: 0;
+    background: var(--navy);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    min-width: 76px;
+    text-align: center;
+  }
+  .ctx-paso .info .hito { font-size: 14px; color: var(--text); margin-bottom: 2px; font-weight: 500; }
+  .ctx-paso .info .resp { font-size: 12px; color: var(--muted); }
+
+  /* ============ FOOTER ============ */
+  .foot {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .foot .name { color: var(--navy); font-weight: 600; }
+  .foot .repo-link {
+    display: inline-block;
+    margin-top: 8px;
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 11px;
+    opacity: 0.7;
+  }
+
+  /* ============ DESKTOP ============ */
+  @media (min-width: 720px) {
+    main { padding: 32px 32px 80px; }
+    .home-hero h1 { font-size: 32px; }
+    .home-stats { gap: 14px; padding: 18px; }
+    .home-stats .s .n { font-size: 26px; }
+    .home-stats .s .l { font-size: 12px; }
+    .menu-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .menu-grid.secondary { grid-template-columns: 1fr 1fr 1fr; }
+    .detail-header h2 { font-size: 26px; }
+    .matriz-row { grid-template-columns: 80px 1fr; }
+  }
+
+  /* ============ PRINT / PDF ============ */
+  .print-only { display: none; }
+
+  @media print {
+    /* Hide UI chrome */
+    body { background: white; }
+    .app { max-width: 100%; background: white; }
+    .topbar, .tabs, .pdf-btn-row, .pdf-btn-hint, .matriz-filtros,
+    .menu-grid, .home-stats, .section-title, .foot { display: none !important; }
+
+    /* Show only the printing section */
+    .view { display: none !important; }
+    body.printing-detail #view-detail.active,
+    body.printing-comision #view-comision.active,
+    body.printing-matriz #view-matriz.active,
+    body.printing-pasos #view-pasos.active,
+    body.printing-contexto #view-contexto.active {
+      display: block !important;
+    }
+
+    main { padding: 0; }
+
+    /* Expand all accordions for printing */
+    .accion-body { max-height: none !important; }
+    .accion { page-break-inside: avoid; break-inside: avoid; border: 1px solid #ddd !important; box-shadow: none !important; margin-bottom: 6px; }
+    .accion-header { background: white !important; }
+    .chevron { display: none !important; }
+    .tab-content { display: block !important; }
+    .tab-content[data-content="lidera"]::before {
+      content: "✓ Acciones que LIDERA";
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--card-color, var(--navy));
+      margin-bottom: 8px;
+      margin-top: 14px;
+      padding-bottom: 4px;
+      border-bottom: 2px solid var(--card-color, var(--navy));
+    }
+    .tab-content[data-content="apoya"]::before {
+      content: "◇ Acciones donde APOYA";
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: #666;
+      margin-bottom: 8px;
+      margin-top: 22px;
+      padding-bottom: 4px;
+      border-bottom: 2px solid #ccc;
+    }
+
+    /* Print header */
+    .print-only { display: block !important; }
+    .print-header {
+      text-align: center;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--navy);
+    }
+    .print-header .cross { font-size: 22px; color: var(--navy); }
+    .print-header .title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--navy);
+      margin: 4px 0 2px;
+    }
+    .print-header .sub {
+      font-size: 12px;
+      color: #666;
+    }
+    .print-footer {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid #ddd;
+      text-align: center;
+      font-size: 10px;
+      color: #888;
+    }
+
+    /* Detail header for print */
+    .detail-header {
+      background: white !important;
+      color: var(--card-color, var(--navy)) !important;
+      border: 2px solid var(--card-color, var(--navy)) !important;
+      margin: 0 0 16px !important;
+      padding: 14px 16px !important;
+    }
+    .detail-header::before { display: none; }
+    .detail-header h2 { color: var(--card-color, var(--navy)) !important; }
+    .detail-header .resp { color: var(--text) !important; opacity: 1; }
+    .detail-header .resp-label { color: var(--muted) !important; opacity: 1; }
+    .detail-header .icon-big { color: var(--card-color, var(--navy)) !important; }
+
+    .funcion-card { border: 1px solid #ddd; background: #fafafa !important; }
+    .cierre-card { background: #fafafa !important; page-break-inside: avoid; }
+    .ctx-paso, .matriz-row, .comision-card { page-break-inside: avoid; }
+
+    /* Save ink for accion summary */
+    .accion .meta-line { display: none; }
+
+    /* Page breaks */
+    h1, h2 { page-break-after: avoid; }
+    .home-hero { page-break-after: avoid; }
+    main > * { color-adjust: exact; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+    @page {
+      margin: 1.5cm 1.5cm 2cm;
+      size: A4;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Print-only header (visible only when printing) -->
+  <div class="print-only print-header">
+    <div class="cross">✝</div>
+    <div class="title">PLAN DE ACCIÓN 2026</div>
+    <div class="sub">Comunidad Emaús Hombres · Parroquia San Antonio de Padua · Sabanalarga</div>
+  </div>
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <button class="back" id="backBtn" aria-label="Volver al menú">← Volver</button>
+    <span class="cross" aria-hidden="true">✝</span>
+    <span class="title" id="topbarTitle">Plan de Acción · Emaús Hombres</span>
+  </header>
+
+  <main>
+
+    <!-- ============ VIEW: HOME ============ -->
+    <section class="view active" id="view-home">
+      <div class="home-hero">
+        <span class="badge">EMAÚS HOMBRES · 2026</span>
+        <h1>Plan de Acción</h1>
+        <p>Toca tu rol o comité para ver lo que te toca. <em>Lo construimos juntos. Lo ejecutamos juntos.</em></p>
+      </div>
+
+      <div class="home-stats">
+        <div class="s"><span class="n">5</span><span class="l">Comités</span></div>
+        <div class="s"><span class="n">3</span><span class="l">Comisiones</span></div>
+        <div class="s"><span class="n">29</span><span class="l">Acciones</span></div>
+        <div class="s"><span class="n">11</span><span class="l">Retos</span></div>
+      </div>
+
+      <div class="section-title">Tu comité o rol</div>
+      <div class="menu-grid" id="menu-comites"></div>
+
+      <div class="section-title">Comisiones transversales</div>
+      <div class="menu-grid secondary" id="menu-comisiones"></div>
+
+      <div class="section-title">Otras secciones</div>
+      <div class="menu-grid secondary">
+        <button class="menu-card" data-go="matriz" style="--card-color:#444; --card-bg:#eeeae0;">
+          <span class="icon">📋</span>
+          <span class="meta"><span class="name">Vista general</span><span class="sub">Las 29 acciones en una lista</span></span>
+          <span class="arrow">›</span>
+        </button>
+        <button class="menu-card" data-go="contexto" style="--card-color:#444; --card-bg:#eeeae0;">
+          <span class="icon">📖</span>
+          <span class="meta"><span class="name">Cómo nace este plan</span><span class="sub">Propósito y conceptos</span></span>
+          <span class="arrow">›</span>
+        </button>
+        <button class="menu-card" data-go="pasos" style="--card-color:#444; --card-bg:#eeeae0;">
+          <span class="icon">📅</span>
+          <span class="meta"><span class="name">Qué sigue ahora</span><span class="sub">Calendario inmediato</span></span>
+          <span class="arrow">›</span>
+        </button>
+      </div>
+
+      <div class="foot">
+        <div>Comunidad <span class="name">Emaús Hombres</span></div>
+        <div>Parroquia San Antonio de Padua · Sabanalarga</div>
+        <div style="margin-top: 6px;">Junio 2026</div>
+      </div>
+    </section>
+
+    <!-- ============ VIEW: DETAIL (rol/comité) ============ -->
+    <section class="view" id="view-detail"></section>
+
+    <!-- ============ VIEW: COMISIÓN ============ -->
+    <section class="view" id="view-comision"></section>
+
+    <!-- ============ VIEW: MATRIZ ============ -->
+    <section class="view" id="view-matriz">
+      <div class="home-hero" style="text-align:left; padding-bottom: 12px;">
+        <h1 style="font-size:22px;">Las 29 acciones del plan</h1>
+        <p style="text-align:left;">Filtra por comité para ver solo lo que le toca a cada uno.</p>
+      </div>
+
+      <div class="pdf-btn-row">
+        <button class="pdf-btn" onclick="descargarPDF('matriz')">
+          <span class="ico">↓</span>
+          Descargar matriz en PDF
+        </button>
+      </div>
+      <div class="pdf-btn-hint">El navegador abrirá el diálogo de impresión — elige "Guardar como PDF"</div>
+
+      <div class="matriz-filtros" id="matriz-filtros"></div>
+      <div class="matriz-list" id="matriz-list"></div>
+    </section>
+
+    <!-- ============ VIEW: CONTEXTO ============ -->
+    <section class="view" id="view-contexto">
+      <div class="home-hero" style="text-align:left; padding-bottom: 12px;">
+        <h1 style="font-size:22px;">Cómo nace este plan</h1>
+      </div>
+
+      <div class="pdf-btn-row">
+        <button class="pdf-btn" onclick="descargarPDF('contexto')">
+          <span class="ico">↓</span>
+          Descargar en PDF
+        </button>
+      </div>
+
+      <div class="ctx-card">
+        <h3>¿De qué va este plan?</h3>
+        <p>Este documento es el mapa de lo que cada uno de nosotros se compromete a hacer durante 2026. Nace de lo que conversamos en la reunión del 26 de mayo y de las respuestas que cada comité dio en la encuesta.</p>
+        <p>Lo que estás leyendo no es algo que se le ocurrió a la Coordinación General; es la cosecha de lo que la comunidad misma propuso.</p>
+      </div>
+
+      <div class="ctx-card">
+        <h3>Lo importante</h3>
+        <p>Cada comité recibe sus acciones aquí, pero el detalle fino — qué actividades hacer, cada cuánto y cómo medirlo — lo construye internamente con sus integrantes.</p>
+        <p>La Coordinación General no se mete en la cocina de cada comité; acompaña, articula y pide cuentas con cariño. <strong>Cuando cada uno cumple lo suyo, la comunidad camina.</strong></p>
+      </div>
+
+      <div class="ctx-card">
+        <h3>Conceptos clave</h3>
+        <p><strong>Comisión Transversal:</strong> equipo formado por hermanos de distintos comités, con un propósito puntual.</p>
+        <p><strong>Acción Liderada:</strong> el comité indicado responde por su cumplimiento ante la Coordinación General.</p>
+        <p><strong>Acción de Apoyo:</strong> el comité participa pero no lidera. Pone gente, recursos o información al servicio del que lleva el timón.</p>
+      </div>
+
+      <div class="ctx-card">
+        <h3>Cómo nos hacemos seguimiento</h3>
+        <p><strong>Reunión periódica:</strong> 60–90 minutos en la última semana de cada mes. Cada coordinador cuenta sus avances y bloqueos.</p>
+        <p><strong>Informe bimensual:</strong> una página por comité con lo cumplido, los indicadores alcanzados y lo que está bloqueado.</p>
+        <p><strong>Tablero en vivo:</strong> Google Sheets compartido donde cada coordinador actualiza el estado de sus acciones. Lo ve toda la comunidad.</p>
+      </div>
+
+      <div class="ctx-card" style="border-left-color: var(--gold-soft);">
+        <h3 style="color: var(--gold-soft);">⚖️ La regla de oro: corresponsabilidad</h3>
+        <p>Cada coordinador responde por lo suyo. La Coordinación General no asume el trabajo operativo de otros comités; su rol es habilitar, articular y dar seguimiento.</p>
+        <p>Cuando un comité no puede cumplir algo, lo dice con tiempo y entre todos ajustamos. <strong>Lo que no se mide, no mejora.</strong></p>
+      </div>
+
+      <div class="ctx-quote">
+        "¿No ardía nuestro corazón mientras nos hablaba en el camino?"
+        <span class="ref">Lucas 24, 32</span>
+      </div>
+    </section>
+
+    <!-- ============ VIEW: PRÓXIMOS PASOS ============ -->
+    <section class="view" id="view-pasos">
+      <div class="home-hero" style="text-align:left; padding-bottom: 12px;">
+        <h1 style="font-size:22px;">Qué sigue ahora</h1>
+        <p style="text-align:left;">Calendario inmediato para arrancar la ejecución del plan.</p>
+      </div>
+
+      <div class="pdf-btn-row">
+        <button class="pdf-btn" onclick="descargarPDF('pasos')">
+          <span class="ico">↓</span>
+          Descargar en PDF
+        </button>
+      </div>
+
+      <div class="ctx-pasos">
+        <div class="ctx-paso">
+          <div class="fecha">Junio 17</div>
+          <div class="info">
+            <div class="hito">Presentación formal del plan al Párroco</div>
+            <div class="resp">Pbro. Roberto Tarra · Coord. General</div>
+          </div>
+        </div>
+        <div class="ctx-paso">
+          <div class="fecha">Junio 18</div>
+          <div class="info">
+            <div class="hito">Socialización del plan con coordinadores y comités</div>
+            <div class="resp">Coord. General + Todos</div>
+          </div>
+        </div>
+        <div class="ctx-paso">
+          <div class="fecha">Junio 23</div>
+          <div class="info">
+            <div class="hito">Entrega de planes operativos internos de cada comité</div>
+            <div class="resp">Cada Comité</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ctx-card" style="margin-top: 24px; border-left-color: var(--navy);">
+        <h3>Para terminar</h3>
+        <p>Este plan no es un documento administrativo: es un compromiso comunitario puesto por escrito. Cada acción tiene nombre y apellido, cada hermano sabe qué le toca, y la Coordinación General está para que nadie quede solo cargando peso ajeno.</p>
+        <p>Lo construimos juntos en la encuesta. Lo priorizamos juntos en la reunión. <strong>Ahora lo ejecutamos juntos.</strong></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Print-only footer (visible only when printing) -->
+  <div class="print-only print-footer">
+    Emaús Hombres · Parroquia San Antonio de Padua · Sabanalarga · Junio 2026
+  </div>
+
+</div>
+
+<script>
+/* ============ DATOS ============ */
+const COMITES = {
+  COORD: {
+    id: 'COORD', icon: '🎯', nombre: 'Coordinación General',
+    sub: 'Rol articulador',
+    responsable: 'Francisco Castro',
+    color: 'var(--c-coord)', bg: 'var(--c-coord-bg)',
+    esRol: true,
+    funcion: 'No es un comité: es el rol que articula, planea y le hace seguimiento a todo lo que pasa en la comunidad. Acompaña a los cinco comités, representa a Emaús ante el Párroco y la Arquidiócesis, e impulsa las comisiones transversales para que arranquen y caminen.',
+    cierre: 'Lo que sigue para la Coordinación General',
+    cierreItems: [
+      'Constituir las tres comisiones transversales durante el primer mes.',
+      'Documentar y socializar la estructura de roles por escrito.',
+      'Montar el tablero de seguimiento (Google Sheets) y mantenerlo vivo.',
+      'Convocar la primera reunión de coordinaciones para validar el plan.',
+      'Reportar mensualmente al Párroco con datos, no impresiones.'
+    ]
+  },
+  FORM: {
+    id: 'FORM', icon: '📖', nombre: 'Comité de Formación',
+    sub: 'Formaciones, dinámicas, cronograma',
+    responsable: 'Francisco Castro (lleva ambos roles por ahora)',
+    color: 'var(--c-form)', bg: 'var(--c-form-bg)',
+    funcion: 'Arma el cronograma periódico de formaciones, delega, asigna, controla y le hace seguimiento a las charlas semanales y a las dinámicas. Mantiene el norte con los lineamientos de la Arquidiócesis y articula el cronograma con la comunidad de Emaús Mujeres.'
+  },
+  LIT: {
+    id: 'LIT', icon: '🕯', nombre: 'Comité de Liturgia',
+    sub: 'Servicios litúrgicos, eucaristía',
+    responsable: 'Marvin Eduardo Villegas Mendoza',
+    color: 'var(--c-lit)', bg: 'var(--c-lit-bg)',
+    funcion: 'Prepara y anima los momentos de oración, las eucaristías y los servicios litúrgicos de la comunidad. Forma y asigna a los servidores (lectores, acólitos, ministros) y se encarga de que Emaús Hombres esté presente en la liturgia parroquial.'
+  },
+  PAS: {
+    id: 'PAS', icon: '🤝', nombre: 'Comité de Pastoral Social',
+    sub: 'Servicio externo, Emaús a la calle',
+    responsable: 'David Mercado',
+    color: 'var(--c-pas)', bg: 'var(--c-pas-bg)',
+    funcion: 'Lleva la voz del servicio hacia afuera: visitas a los sectores vulnerables ("Emaús a la calle"), colectas internas, entregas de ayuda en alimentación y vestuario, e inventario y custodia del almacén comunitario.'
+  },
+  INT: {
+    id: 'INT', icon: '🙏', nombre: 'Equipo de Intercesión',
+    sub: 'Oración, baúl de peticiones',
+    responsable: 'Jhonny Alberto Rodríguez De La Rosa',
+    color: 'var(--c-int)', bg: 'var(--c-int-bg)',
+    funcion: 'Cubre espiritualmente todo lo que la comunidad hace. Visita a los hermanos enfermos y a los que están pasando dificultades, lidera la oración por las necesidades de Emaús y mantiene el puente de la comunidad con el Santísimo. Lidera las oraciones de las formaciones.'
+  },
+  FRAT: {
+    id: 'FRAT', icon: '❤️', nombre: 'Comité de Fraternidad',
+    sub: 'Cohesión interna, cumpleaños',
+    responsable: 'José Ignacio Peña Hoyos',
+    color: 'var(--c-frat)', bg: 'var(--c-frat-bg)',
+    funcion: 'Cuida de adentro hacia adentro: celebra cumpleaños, organiza jornadas de integración, visita a los hermanos alejados (R7 y los ausentes) y a los que han dejado de venir, y mantiene vivo el espíritu fraternal entre los hermanos.'
+  }
+};
+
+const COMISIONES = {
+  PROS: {
+    id: 'PROS', icon: '💰', nombre: 'Prosperidad con Propósito',
+    color: 'var(--c-pros)', bg: 'var(--c-pros-bg)',
+    proposito: 'Identificar, planear, controlar y ejecutar estrategias destinadas a la sostenibilidad financiera de la comunidad.',
+    funciones: [
+      'Coordinar ventas y rifas quincenales en la eucaristía de 11 a.m.',
+      'Llevar control de aportes mensuales por comité.',
+      'Recaudar fondos para gastos fijos del almacén.',
+      'Reportar mensualmente a la Coordinación General.'
+    ]
+  },
+  SEMB: {
+    id: 'SEMB', icon: '📱', nombre: 'Sembradores Digitales',
+    color: 'var(--c-semb)', bg: 'var(--c-semb-bg)',
+    proposito: 'Administrar, controlar y mejorar la comunicación digital de la comunidad. Crear y mantener activos digitales que sostengan el fervor.',
+    funciones: [
+      'Administrar los grupos de WhatsApp con disciplina y constancia.',
+      'Crear imágenes, videos y piezas digitales para convocatorias y formaciones.',
+      'Difundir mensajes motivacionales y comunicación oportuna.',
+      'Documentar visualmente las actividades comunitarias.'
+    ]
+  },
+  RET: {
+    id: 'RET', icon: '⛰', nombre: 'PreRetiro',
+    color: 'var(--c-ret)', bg: 'var(--c-ret-bg)',
+    proposito: 'Coordinar todas las acciones encaminadas a las gestiones previas a la realización de un retiro. Conformada por hermanos con experiencia en el tema.',
+    funciones: [
+      'Levantar plan de retiro: tema, fecha, sede, presupuesto, palancas.',
+      'Coordinar logística previa (alimentación, transporte, materiales).',
+      'Articular con las realidades parroquiales para apoyo.',
+      'Acompañar formación del equipo del retiro.'
+    ]
+  }
+};
+
+const ACCIONES = [
+  { cod: 'R1-A1', desc: 'Aporte mensual programado por cada comité, con compromiso voluntario de los integrantes.', lidera: ['TODOS'], apoyan: ['PROS'], peri: 'Mensual', reto: 'Sostenibilidad Financiera' },
+  { cod: 'R1-A2', desc: 'Ventas y rifas periódicas en la eucaristía dominical de 11:00 a.m., rotando entre comités cada 15 días (bolis, tutifruti, paletas, comida).', lidera: ['PROS'], apoyan: ['TODOS'], peri: 'Quincenal (Dom 11 a.m.)', reto: 'Sostenibilidad Financiera' },
+  { cod: 'R1-A3', desc: 'Constituir y poner en marcha la Comisión "Prosperidad con Propósito" para identificar, planear y controlar estrategias de sostenibilidad financiera.', lidera: ['COORD'], apoyan: [], peri: 'Hito (constitución única)', reto: 'Sostenibilidad Financiera' },
+
+  { cod: 'R12-A1', desc: 'Contactar a los hermanos del Retiro 7 (R7) y a los ausentes para conocer su realidad actual y mantenerlos activos en la comunidad.', lidera: ['FRAT'], apoyan: ['LIT'], peri: 'Mensual', reto: 'Convocatoria y Motivación' },
+  { cod: 'R12-A2', desc: 'Jornadas de alabanza, despedidas, llegadas y actividades de integración comunitaria.', lidera: ['FRAT'], apoyan: ['LIT','INT'], peri: 'Bimestral', reto: 'Convocatoria y Motivación' },
+  { cod: 'R12-A3', desc: 'Cada coordinador participa y delega obligatoriamente 2 miembros (fijos o rotativos) a las actividades parroquiales. Se reporta al Párroco con seguimiento mensual.', lidera: ['TODOS'], apoyan: ['COORD'], peri: 'Por actividad parroquial', reto: 'Convocatoria y Motivación' },
+  { cod: 'R12-A4', desc: 'Constituir y poner en marcha la Comisión "Sembradores Digitales" para administrar y mejorar los grupos de WhatsApp, mensajes constantes, imágenes, videos y activos digitales.', lidera: ['COORD'], apoyan: [], peri: 'Hito (constitución única)', reto: 'Convocatoria y Motivación' },
+  { cod: 'R12-A5', desc: 'Implementar el "Baúl de las Peticiones" en cada formación: colocar el baúl en un lugar visible para que cualquier hermano pueda escribir y depositar una petición de oración de forma anónima. El Equipo de Intercesión recoge y custodia las peticiones.', lidera: ['INT'], apoyan: ['LIT'], peri: 'Semanal (en cada formación)', reto: 'Vida de Oración', nuevo: true },
+  { cod: 'R12-A6', desc: 'El Equipo de Intercesión lidera siempre la oración inicial y/o final de las formaciones, sin importar a qué comité le corresponda ejecutar la formación. En cada oración se toma al menos una petición del baúl para presentarla a la comunidad.', lidera: ['INT'], apoyan: [], peri: 'Semanal (en cada formación)', reto: 'Vida de Oración', nuevo: true },
+
+  { cod: 'R5-A1', desc: 'Crear una base de datos de la comunidad mediante formulario digital para mapear dones, profesiones y competencias de los hermanos.', lidera: ['INT'], apoyan: ['COORD'], peri: 'Hito (lanzamiento + actualización trimestral)', reto: 'Perfiles y Roles' },
+  { cod: 'R5-A2', desc: 'Designar responsabilidades claras y medibles dentro de cada comité, incluida la asignación a comisiones especiales según perfil.', lidera: ['TODOS'], apoyan: ['COORD'], peri: 'Hito (al inicio del semestre)', reto: 'Perfiles y Roles' },
+
+  { cod: 'R9-A1', desc: 'Mantener, mejorar y consolidar el sistema digitalizado QR para el registro de asistencia. Documentar el procedimiento estándar.', lidera: ['FORM'], apoyan: ['COORD'], peri: 'Continuo', reto: 'Registro de Asistencia' },
+  { cod: 'R9-A2', desc: 'Diligenciar asistencia en eventos como rosarios, eucaristías y servicios parroquiales.', lidera: ['FORM'], apoyan: [], peri: 'Por evento', reto: 'Registro de Asistencia' },
+  { cod: 'R9-A3', desc: 'Rendir informes mensuales de asistencia a la comunidad como estrategia de motivación y rendición de cuentas.', lidera: ['COORD'], apoyan: [], peri: 'Mensual', reto: 'Registro de Asistencia' },
+
+  { cod: 'R2-A1', desc: '"Emaús a la calle": una visita mensual a un sector vulnerable que reemplaza una formación semanal, coordinada con otras realidades parroquiales.', lidera: ['PAS'], apoyan: ['FORM','FRAT'], peri: 'Mensual', reto: 'Pastoral Social' },
+  { cod: 'R2-A2', desc: 'Colectas internas: mercados, ropa, elementos de aseo, juguetes y dispositivos no usados.', lidera: ['PAS'], apoyan: ['INT','FRAT'], peri: 'Mensual', reto: 'Pastoral Social' },
+
+  { cod: 'R6-A1', desc: 'Diseñar el cronograma de formación periódico (conjunto con Emaús Mujeres) alineado con los estándares de la Arquidiócesis de Barranquilla y la realidad de la comunidad.', lidera: ['FORM'], apoyan: ['COORD'], peri: 'Hito (semestral) + Revisión trimestral', reto: 'Cronograma de Formación' },
+  { cod: 'R6-A2', desc: 'Replicar la mística del retiro en las formaciones semanales (espacios de intimidad, oración, testimonios).', lidera: ['FORM'], apoyan: ['INT','LIT'], peri: 'Semanal', reto: 'Cronograma de Formación' },
+
+  { cod: 'R11-A1', desc: 'Coordinar convocatorias y audiciones para hermanos con dotes musicales o ganas de aprender.', lidera: ['LIT'], apoyan: ['FRAT'], peri: 'Hito (lanzamiento) + Trimestral', reto: 'Ministerio de Música' },
+  { cod: 'R11-A2', desc: 'Hacer encuentros para mostrar y desarrollar los talentos musicales de los hermanos (idealmente con la comunidad de mujeres).', lidera: ['LIT'], apoyan: ['FRAT','FORM'], peri: 'Bimestral', reto: 'Ministerio de Música' },
+
+  { cod: 'R7A-A1', desc: 'Designar a los arquitectos y técnicos de la comunidad para presupuestar costos y planear las actividades de adecuación del almacén.', lidera: ['PAS'], apoyan: ['COORD'], peri: 'Hito (diagnóstico + presupuesto)', reto: 'Almacén de Emaús' },
+  { cod: 'R7A-A2', desc: 'Compromiso de aporte mensual de cada grupo para sostenimiento y gastos fijos del almacén (luz, limpieza, mantenimiento).', lidera: ['PROS'], apoyan: ['TODOS'], peri: 'Mensual', reto: 'Almacén de Emaús' },
+  { cod: 'R7A-A3', desc: 'Levantar y mantener el inventario de activos y recursos de Emaús.', lidera: ['PAS'], apoyan: ['COORD'], peri: 'Hito + Revisión trimestral', reto: 'Almacén de Emaús' },
+
+  { cod: 'R8-A1', desc: 'Delegar a los integrantes de cada comité a las comisiones (transversales o temporales) según rol y vocación.', lidera: ['TODOS'], apoyan: ['COORD'], peri: 'Hito (al constituir cada comisión)', reto: 'Estructura de Coordinaciones' },
+  { cod: 'R8-A2', desc: 'Establecer roles y funciones de apoyo claramente, documentadas por escrito.', lidera: ['COORD'], apoyan: ['TODOS'], peri: 'Hito (al inicio del semestre)', reto: 'Estructura de Coordinaciones' },
+  { cod: 'R8-A3', desc: 'Socializar y convocar a todos los integrantes de las coordinaciones para validar la estructura.', lidera: ['COORD'], apoyan: ['TODOS'], peri: 'Hito (al inicio + revisión semestral)', reto: 'Estructura de Coordinaciones' },
+
+  { cod: 'R10-A1', desc: 'Incluir un integrante del EPAP (Equipo Parroquial para la Animación Pastoral) en el equipo coordinador de Emaús Hombres.', lidera: ['COORD'], apoyan: [], peri: 'Hito (gestión con el Párroco)', reto: 'Articulación Parroquial' },
+  { cod: 'R10-A2', desc: 'Hacer misión visitando los barrios y sectores de la parroquia para acercarnos como comunidad.', lidera: ['PAS'], apoyan: ['FRAT','INT'], peri: 'Mensual (alineado con R2)', reto: 'Articulación Parroquial' },
+  { cod: 'R10-A3', desc: 'Articular más acciones con el Párroco mediante reuniones de seguimiento periódicas.', lidera: ['COORD'], apoyan: [], peri: 'Mensual', reto: 'Articulación Parroquial' }
+];
+
+/* Nombres para mostrar */
+const ENTIDAD_NOMBRE = {
+  COORD: 'Coordinación General',
+  FORM:  'Formación',
+  LIT:   'Liturgia',
+  PAS:   'Pastoral Social',
+  INT:   'Intercesión',
+  FRAT:  'Fraternidad',
+  PROS:  'Com. Prosperidad',
+  SEMB:  'Com. Sembradores',
+  RET:   'Com. PreRetiro',
+  TODOS: 'Todos los comités'
+};
+
+/* ============ HELPERS ============ */
+function lideradasDe(id) { return ACCIONES.filter(a => a.lidera.includes(id)); }
+function apoyoDe(id) { return ACCIONES.filter(a => a.apoyan.includes(id)); }
+
+function showView(viewId) {
+  document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
+  const el = document.getElementById('view-' + viewId);
+  if (el) el.classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'instant' });
+}
+
+function setTopbar(title, showBack) {
+  document.getElementById('topbarTitle').textContent = title;
+  const back = document.getElementById('backBtn');
+  if (showBack) back.classList.add('visible');
+  else back.classList.remove('visible');
+}
+
+/* ============ PDF DOWNLOAD ============ */
+function descargarPDF(viewType) {
+  // Set body class to control which view prints
+  document.body.className = 'printing-' + viewType;
+
+  // Set document title for PDF filename
+  const originalTitle = document.title;
+  let newTitle = 'Plan Emaus 2026';
+  const topbarTitle = document.getElementById('topbarTitle').textContent;
+  if (viewType === 'detail') newTitle = 'Plan Emaus - ' + topbarTitle;
+  else if (viewType === 'comision') newTitle = 'Plan Emaus - ' + topbarTitle;
+  else if (viewType === 'matriz') newTitle = 'Plan Emaus - Vista General';
+  else if (viewType === 'pasos') newTitle = 'Plan Emaus - Que sigue ahora';
+  else if (viewType === 'contexto') newTitle = 'Plan Emaus - Como nace este plan';
+  document.title = newTitle;
+
+  // Slight delay to ensure styles apply
+  setTimeout(() => {
+    window.print();
+    // Restore after print
+    setTimeout(() => {
+      document.body.className = '';
+      document.title = originalTitle;
+    }, 200);
+  }, 100);
+}
+
+/* ============ RENDER HOME MENU ============ */
+function renderHomeMenu() {
+  const cont = document.getElementById('menu-comites');
+  const order = ['COORD','FORM','LIT','PAS','INT','FRAT'];
+  cont.innerHTML = order.map(id => {
+    const c = COMITES[id];
+    const lid = lideradasDe(id).length;
+    const apo = apoyoDe(id).length;
+    return `
+      <button class="menu-card" data-go="detail" data-id="${id}" style="--card-color:${c.color}; --card-bg:${c.bg};">
+        <span class="icon">${c.icon}</span>
+        <span class="meta">
+          <span class="name">${c.nombre}</span>
+          <span class="sub">${c.responsable.split(' (')[0]}</span>
+          <span class="counts">
+            <span class="lid">${lid} lidera</span>
+            <span>${apo} apoya</span>
+          </span>
+        </span>
+        <span class="arrow">›</span>
+      </button>
+    `;
+  }).join('');
+
+  const cont2 = document.getElementById('menu-comisiones');
+  cont2.innerHTML = Object.values(COMISIONES).map(co => `
+    <button class="menu-card" data-go="comision" data-id="${co.id}" style="--card-color:${co.color}; --card-bg:${co.bg};">
+      <span class="icon">${co.icon}</span>
+      <span class="meta">
+        <span class="name">${co.nombre}</span>
+        <span class="sub">Comisión transversal</span>
+      </span>
+      <span class="arrow">›</span>
+    </button>
+  `).join('');
+}
+
+/* ============ RENDER DETAIL ============ */
+function renderDetail(id) {
+  const c = COMITES[id];
+  if (!c) return;
+  const lid = lideradasDe(id);
+  const apo = apoyoDe(id);
+
+  const view = document.getElementById('view-detail');
+  view.innerHTML = `
+    <div class="detail-header" style="--card-color:${c.color};">
+      <div class="icon-big">${c.icon}</div>
+      <h2>${c.nombre}</h2>
+      <div class="resp-label">${c.esRol ? 'Responsable del rol' : 'Coordinador'}</div>
+      <div class="resp">${c.responsable}</div>
+    </div>
+
+    <div class="funcion-card" style="--card-color:${c.color}; --card-bg:${c.bg};">
+      <div class="label">¿Qué hace?</div>
+      <p>${c.funcion}</p>
+    </div>
+
+    <div class="pdf-btn-row">
+      <button class="pdf-btn" onclick="descargarPDF('detail')" style="background:${c.color};">
+        <span class="ico">↓</span>
+        Descargar mis acciones en PDF
+      </button>
+    </div>
+    <div class="pdf-btn-hint">El navegador abrirá el diálogo de impresión — elige "Guardar como PDF"</div>
+
+    <div class="tabs" style="--card-color:${c.color};">
+      <button class="tab active" data-tab="lidera">
+        Lidera <span class="count">${lid.length}</span>
+      </button>
+      <button class="tab" data-tab="apoya">
+        Apoya <span class="count">${apo.length}</span>
+      </button>
+    </div>
+
+    <div class="tab-content active" data-content="lidera">
+      ${lid.length === 0
+        ? `<div class="empty-msg">No hay acciones lideradas en exclusiva. Este rol/comité actúa como soporte de los demás.</div>`
+        : lid.map(a => renderAccion(a, 'lidera', c.color, c.bg)).join('')
+      }
+    </div>
+
+    <div class="tab-content" data-content="apoya">
+      ${apo.length === 0
+        ? `<div class="empty-msg">No hay acciones de apoyo asignadas. Este comité está enfocado en lo que lidera.</div>`
+        : apo.map(a => renderAccion(a, 'apoya', c.color, c.bg)).join('')
+      }
+    </div>
+
+    ${renderCierre(c)}
+  `;
+
+  // Tab switching
+  view.querySelectorAll('.tab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      view.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+      view.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      view.querySelector(`[data-content="${tab.dataset.tab}"]`).classList.add('active');
+    });
+  });
+
+  // Acción expand/collapse
+  view.querySelectorAll('.accion-header').forEach(h => {
+    h.addEventListener('click', () => {
+      const card = h.closest('.accion');
+      card.classList.toggle('open');
+    });
+  });
+}
+
+function renderAccion(a, modo, color, bg) {
+  const isNew = a.nuevo ? ' nuevo' : '';
+  const lidNames = a.lidera.map(id => ENTIDAD_NOMBRE[id]).join(', ');
+  const apoNames = a.apoyan.length ? a.apoyan.map(id => ENTIDAD_NOMBRE[id]).join(', ') : '—';
+
+  let metaPills = '';
+  if (modo === 'lidera') {
+    metaPills = `<span class="pill">⏱ ${a.peri}</span>${a.apoyan.length ? `<span class="pill">Apoyan: ${apoNames}</span>` : ''}`;
+  } else {
+    metaPills = `<span class="pill">⏱ ${a.peri}</span><span class="pill">Lidera: ${lidNames}</span>`;
+  }
+
+  return `
+    <div class="accion open" style="--card-color:${color}; --card-bg:${bg};">
+      <button class="accion-header">
+        <span class="cod-pill${isNew}">${a.cod}</span>
+        <span class="summary">
+          <span class="text">${shortenText(a.desc)}</span>
+          <span class="meta-line">${metaPills}</span>
+        </span>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="accion-body">
+        <div class="accion-body-inner">
+          <div class="row"><div class="lab">Acción</div><div class="val">${a.desc}</div></div>
+          <div class="row"><div class="lab">Lidera</div><div class="val lidera-val">${lidNames}</div></div>
+          <div class="row"><div class="lab">Apoyan</div><div class="val">${apoNames}</div></div>
+          <div class="row"><div class="lab">Periodicidad</div><div class="val">${a.peri}</div></div>
+          <div class="row"><div class="lab">Reto</div><div class="val">${a.reto}</div></div>
+          ${a.nuevo ? `<div class="row"><div class="lab">Estado</div><div class="val" style="color:#1B7A3E; font-weight:600;">🆕 Acción nueva en esta versión</div></div>` : ''}
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function shortenText(text, max = 90) {
+  if (text.length <= max) return text;
+  const cut = text.lastIndexOf(' ', max);
+  return text.substring(0, cut > 0 ? cut : max) + '…';
+}
+
+function renderCierre(c) {
+  if (c.esRol) {
+    return `
+      <div class="cierre-card" style="--card-color:${c.color}; --card-bg:${c.bg};">
+        <div class="label">📋 ${c.cierre}</div>
+        <ol>${c.cierreItems.map(i => `<li>${i}</li>`).join('')}</ol>
+      </div>
+    `;
+  }
+  return `
+    <div class="cierre-card" style="--card-color:${c.color}; --card-bg:${c.bg};">
+      <div class="label">📋 La tarea de cierre del comité</div>
+      <p>Reúne a tu equipo y, en sesión interna, para cada acción liderada definan:</p>
+      <ol>
+        <li>Las actividades concretas que la harán posible (qué se hace exactamente).</li>
+        <li>La periodicidad afinada (cuándo se hace, con qué frecuencia).</li>
+        <li>La métrica de seguimiento (cómo sabemos que se cumplió).</li>
+        <li>Los hermanos responsables dentro del comité (quién lo ejecuta).</li>
+      </ol>
+      <div class="deadline">
+        Entrega del plan operativo interno a la Coordinación General antes del <strong>23 de junio de 2026</strong>.
+      </div>
+    </div>
+  `;
+}
+
+/* ============ RENDER COMISIÓN ============ */
+function renderComision(id) {
+  const co = COMISIONES[id];
+  if (!co) return;
+  const lid = ACCIONES.filter(a => a.lidera.includes(id));
+
+  const view = document.getElementById('view-comision');
+  view.innerHTML = `
+    <div class="detail-header" style="--card-color:${co.color};">
+      <div class="icon-big">${co.icon}</div>
+      <h2>Comisión ${co.nombre}</h2>
+      <div class="resp-label">Comisión transversal</div>
+      <div class="resp">Conformada por hermanos de varios comités</div>
+    </div>
+
+    <div class="funcion-card" style="--card-color:${co.color}; --card-bg:${co.bg};">
+      <div class="label">Propósito</div>
+      <p>${co.proposito}</p>
+    </div>
+
+    <div class="pdf-btn-row">
+      <button class="pdf-btn" onclick="descargarPDF('comision')" style="background:${co.color};">
+        <span class="ico">↓</span>
+        Descargar info de comisión en PDF
+      </button>
+    </div>
+    <div class="pdf-btn-hint">El navegador abrirá el diálogo de impresión — elige "Guardar como PDF"</div>
+
+    <div class="comision-card" style="--c-color:${co.color}; --c-bg:${co.bg};">
+      <div class="func-title">Funciones clave</div>
+      <ul>${co.funciones.map(f => `<li>${f}</li>`).join('')}</ul>
+    </div>
+
+    ${lid.length > 0 ? `
+      <div class="section-title">Acciones que lidera esta comisión</div>
+      ${lid.map(a => renderAccion(a, 'lidera', co.color, co.bg)).join('')}
+    ` : ''}
+
+    <div class="cierre-card" style="--card-color:${co.color}; --card-bg:${co.bg};">
+      <div class="label">📋 Próximos pasos</div>
+      <p>Esta comisión debe quedar <strong>constituida durante el primer mes</strong> del plan. Cada comité aportará al menos un hermano como integrante.</p>
+    </div>
+  `;
+
+  view.querySelectorAll('.accion-header').forEach(h => {
+    h.addEventListener('click', () => { h.closest('.accion').classList.toggle('open'); });
+  });
+}
+
+/* ============ RENDER MATRIZ ============ */
+let matrizFiltro = 'TODOS';
+function renderMatriz() {
+  const filtrosCont = document.getElementById('matriz-filtros');
+  const filtros = [
+    { id: 'TODOS', label: 'Todas (29)' },
+    { id: 'COORD', label: '🎯 Coord. Gral' },
+    { id: 'FORM',  label: '📖 Formación' },
+    { id: 'LIT',   label: '🕯 Liturgia' },
+    { id: 'PAS',   label: '🤝 Pastoral' },
+    { id: 'INT',   label: '🙏 Intercesión' },
+    { id: 'FRAT',  label: '❤️ Fraternidad' },
+    { id: 'PROS',  label: '💰 Prosperidad' }
+  ];
+  filtrosCont.innerHTML = filtros.map(f => `
+    <button class="filtro-chip ${f.id === matrizFiltro ? 'active' : ''}" data-filtro="${f.id}">${f.label}</button>
+  `).join('');
+
+  filtrosCont.querySelectorAll('.filtro-chip').forEach(btn => {
+    btn.addEventListener('click', () => { matrizFiltro = btn.dataset.filtro; renderMatriz(); });
+  });
+
+  const list = document.getElementById('matriz-list');
+  const filtradas = matrizFiltro === 'TODOS'
+    ? ACCIONES
+    : ACCIONES.filter(a => a.lidera.includes(matrizFiltro) || a.apoyan.includes(matrizFiltro));
+
+  if (filtradas.length === 0) {
+    list.innerHTML = `<div class="empty-msg">No hay acciones para este filtro.</div>`;
+    return;
+  }
+
+  list.innerHTML = filtradas.map(a => {
+    const lidNames = a.lidera.map(id => ENTIDAD_NOMBRE[id]).join(', ');
+    const apoNames = a.apoyan.length ? a.apoyan.map(id => ENTIDAD_NOMBRE[id]).join(', ') : null;
+    return `
+      <div class="matriz-row">
+        <div class="cod">${a.cod}</div>
+        <div class="body">
+          <div class="desc">${a.desc}</div>
+          <div class="tags">
+            <span class="tag lider">▸ ${lidNames}</span>
+            ${apoNames ? `<span class="tag">apoyo: ${apoNames}</span>` : ''}
+            <span class="tag peri">${a.peri}</span>
+            ${a.nuevo ? `<span class="tag nuevo">🆕 Nueva</span>` : ''}
+          </div>
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+/* ============ NAVIGATION ============ */
+// Safe wrapper: history.replaceState fails inside sandboxed iframes (about:srcdoc)
+function safeReplaceState(hash) {
+  try { history.replaceState(null, '', hash); } catch (e) { /* sandboxed iframe; silently ignore */ }
+}
+
+function navigateTo(target, params = {}) {
+  if (target === 'home') {
+    showView('home');
+    setTopbar('Plan de Acción · Emaús Hombres', false);
+    safeReplaceState('#');
+  } else if (target === 'detail') {
+    const id = params.id;
+    renderDetail(id);
+    showView('detail');
+    setTopbar(COMITES[id].nombre, true);
+    safeReplaceState('#' + id.toLowerCase());
+  } else if (target === 'comision') {
+    const id = params.id;
+    renderComision(id);
+    showView('comision');
+    setTopbar('Comisión ' + COMISIONES[id].nombre, true);
+    safeReplaceState('#c-' + id.toLowerCase());
+  } else if (target === 'matriz') {
+    renderMatriz();
+    showView('matriz');
+    setTopbar('Vista general', true);
+    safeReplaceState('#matriz');
+  } else if (target === 'contexto') {
+    showView('contexto');
+    setTopbar('Cómo nace este plan', true);
+    safeReplaceState('#contexto');
+  } else if (target === 'pasos') {
+    showView('pasos');
+    setTopbar('Qué sigue ahora', true);
+    safeReplaceState('#pasos');
+  }
+}
+
+/* ============ EVENT WIRING ============ */
+document.addEventListener('click', (e) => {
+  const card = e.target.closest('[data-go]');
+  if (card) {
+    e.preventDefault();
+    navigateTo(card.dataset.go, { id: card.dataset.id });
+  }
+});
+
+document.getElementById('backBtn').addEventListener('click', () => { navigateTo('home'); });
+
+// Browser back button support
+window.addEventListener('popstate', () => {
+  try { handleHash(); } catch (e) { navigateTo('home'); }
+});
+
+function handleHash() {
+  let hash = '';
+  try { hash = (location.hash || '').replace('#', ''); } catch (e) { hash = ''; }
+  if (!hash) { navigateTo('home'); return; }
+  if (hash === 'matriz') navigateTo('matriz');
+  else if (hash === 'contexto') navigateTo('contexto');
+  else if (hash === 'pasos') navigateTo('pasos');
+  else if (hash.startsWith('c-')) {
+    const id = hash.substring(2).toUpperCase();
+    if (COMISIONES[id]) navigateTo('comision', { id });
+    else navigateTo('home');
+  } else {
+    const id = hash.toUpperCase();
+    if (COMITES[id]) navigateTo('detail', { id });
+    else navigateTo('home');
+  }
+}
+
+/* ============ INIT ============ */
+renderHomeMenu();
+handleHash();
+</script>
+
+</body>
+</html>
